@@ -1,4 +1,4 @@
-### Datum: 31. 12. 2018.
+# Datum: 31. 12. 2018.
 ### Urađeno:
 * Postavljena je scena.
 * Zvuk moze da se snima.
