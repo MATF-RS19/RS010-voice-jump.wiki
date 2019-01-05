@@ -1,4 +1,4 @@
-### Datum: 04. 01. 2019.
+# Datum: 04. 01. 2019.
 ### Urađeno:
 * Napravljene su klase za igrača, prepreke i snimanje zvuka.
 * Igrač se iscrtava kao crvena lopta. Prepreke se iscrtavaju kao zeleni pravougaonici.
